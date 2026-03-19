@@ -4,6 +4,14 @@ LingoLive is an immersive, AI-powered language learning application built with *
 
 ![Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
 
+## 📱 Screenshots
+
+<div align="center">
+  <img src="public/images/Web.png" width="800" alt="Web Version" />
+  <br />
+  <img src="public/images/Mobile.png" width="300" alt="Mobile Version" />
+</div>
+
 ## ✨ Key Features
 
 *   **🎙️ Multimodal Live Practice**: Practice speaking with an AI partner using Gemini's state-of-the-art Multimodal Live API (Low-latency voice interaction).
